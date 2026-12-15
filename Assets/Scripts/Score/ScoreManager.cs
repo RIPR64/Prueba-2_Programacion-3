@@ -13,7 +13,7 @@ public class ScoreManager : MonoBehaviour
     {
         itemValuesDictionary = new Dictionary<GameItem, int>();
 
-        for (int i = 0; i < itemNames.Count - 1; i++)
+        for (int i = 0; i < itemNames.Count; i++)
         {
             GameItem itemName = itemNames[i];
             int itemValue = itemValues[i];
